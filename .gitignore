@@ -1,0 +1,6 @@
+backend/server
+backend.tar.gz
+.env
+*.env
+*.log
+__pycache__/
